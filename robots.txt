@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+Allow: /my-art/
+
+Sitemap: https://galka-art.github.io/my-art/sitemap.xml
