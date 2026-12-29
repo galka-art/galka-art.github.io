@@ -15,7 +15,7 @@ title: Galka Art — Онлайн-галерея акварели и графи�
 <div align="center">
   <h1>Арт-галерея</h1>
   <hr />
-  <p>Персональная онлайн-галерея картин: акварель и чёрно-белая графика на Jupyter Book 2 и MyST.</p>
+  <p>Персональная онлайн-галерея картин: акварель и чёрно-белая графика на JB 2 и MyST.</p>
 </div>
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-2ea44f?logo=github&logoColor=white)](https://galka-art.github.io/my-art/)
