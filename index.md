@@ -32,7 +32,7 @@ title: Galka Art — Онлайн-галерея акварели и графи�
 **[Новости галереи](https://galka-art.github.io/my-art/news/)** ·
 **[Гайд](https://galka-art.github.io/my-art/site-guide/)**
 
-<img src="https://raw.githubusercontent.com/galka-art/my-art/refs/heads/main/assets/gallery-preview.png" alt="Главная страница Арт-галереи" width="840" />
+<img src="/gallery-preview.png" alt="Главная страница Арт-галереи" style="max-width: 100%; height: auto;" />
 
 </div>
 
